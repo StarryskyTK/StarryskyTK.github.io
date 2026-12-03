@@ -17,9 +17,9 @@ https://github.com/pages-themes/slate
 
 ## vibe coding的小游戏
 
-> [This is a blockquote following a header.](https://starryskytk.github.io/jump-game/)
+> [涂鸦跳跃](https://starryskytk.github.io/jump-game/)
 >
-> [When something is important enough, you do it even if the odds are not in your favor.](https://starryskytk.github.io/dino-game/)
+> [小恐龙](https://starryskytk.github.io/dino-game/)
 
 ### Header 3
 
