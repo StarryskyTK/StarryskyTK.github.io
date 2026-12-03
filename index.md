@@ -15,11 +15,11 @@ https://github.com/pages-themes/slate
 
 然后点开刚刚 fork 的在自己账户下的项目地址，点 settings 把项目名改成 自己的用户名.github.io
 
-## Header 2
+## vibe coding的小游戏
 
-> This is a blockquote following a header.
+> [This is a blockquote following a header.](https://starryskytk.github.io/jump-game/)
 >
-> When something is important enough, you do it even if the odds are not in your favor.
+> [When something is important enough, you do it even if the odds are not in your favor.](https://starryskytk.github.io/dino-game/)
 
 ### Header 3
 
