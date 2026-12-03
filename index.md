@@ -2,9 +2,9 @@
 layout: default
 ---
 
-我很 **强**, _贪玩_, or ~~不会被打败~~.
+我很 **强**, _贪玩_, and ~~不会被打败~~.
 
-[不要点哦](./another-page.html).
+[不要点哦，没有做的菜单界面](./another-page.html).
 
 
 # 这是一个记录自己搭建的blog
