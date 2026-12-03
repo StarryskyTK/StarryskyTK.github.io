@@ -2,17 +2,18 @@
 layout: default
 ---
 
-Text can be **bold**, _italic_, or ~~strikethrough~~.
+我很 **强**, _贪玩_, or ~~不会被打败~~.
 
-[Link to another page](./another-page.html).
+[不要点哦](./another-page.html).
 
-There should be whitespace between paragraphs.
 
-There should be whitespace between paragraphs. We recommend including a README, or a file with information about your project.
+# 这是一个记录自己搭建的blog
 
-# Header 1
+fork这个
 
-This is a normal paragraph following a header. GitHub is a code hosting platform for version control and collaboration. It lets you and others work together on projects from anywhere.
+https://github.com/pages-themes/slate
+
+然后点开刚刚 fork 的在自己账户下的项目地址，点 settings 把项目名改成 自己的用户名.github.io
 
 ## Header 2
 
