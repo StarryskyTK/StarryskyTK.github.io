@@ -20,6 +20,16 @@ https://github.com/pages-themes/slate
 > [涂鸦跳跃](https://starryskytk.github.io/jump-game/)
 >
 > [小恐龙](https://starryskytk.github.io/dino-game/)
+>
+> starryskytk.github.io/frog-jump/
+>
+> starryskytk.github.io/wolf-catch-eggs/
+>
+> starryskytk.github.io/tetris/
+>
+> https://starryskytk.github.io/gta-flight-school/
+>
+> https://starryskytk.github.io/if-U-r-a-man-U-should-go-down-100-floors/
 
 ### Header 3
 
