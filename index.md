@@ -21,15 +21,15 @@ https://github.com/pages-themes/slate
 >
 > [小恐龙](https://starryskytk.github.io/dino-game/)
 >
-> starryskytk.github.io/frog-jump/
+> [小跳蛙](https://starryskytk.github.io/frog-jump/)
 >
-> starryskytk.github.io/wolf-catch-eggs/
+> [狼抓蛋](https://starryskytk.github.io/wolf-catch-eggs/)
 >
-> starryskytk.github.io/tetris/
+> [俄罗斯方块](https://starryskytk.github.io/tetris/)
 >
-> https://starryskytk.github.io/gta-flight-school/
+> [gta飞行学校](https://starryskytk.github.io/gta-flight-school/)
 >
-> https://starryskytk.github.io/if-U-r-a-man-U-should-go-down-100-floors/
+> [是man就下100层](https://starryskytk.github.io/if-U-r-a-man-U-should-go-down-100-floors/)
 
 ### Header 3
 
